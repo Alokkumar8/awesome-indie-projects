@@ -30,6 +30,8 @@ We group projects into random categories that have absolutely nothing to do with
 - [Leedlime](https://leedlime.com) - find leads from Reddit
 - [Saassy Board](https://saassy-board.com) - List your SaaS, earn monthly cash, help feed people in need!
 
+- [FairValid](https://fairvalid.com/en) - Email verification through a web app, REST API and hosted MCP, with shared monthly free credits and paid additional usage.
+
 ## 🛸 UFO Sightings
 
 - [SyncReads](https://syncreads.com) - Organize all the web content in one place. Save time on ads and distractions. Replace multiple apps. Read offline and sync your library across devices, anytime, anywhere.
