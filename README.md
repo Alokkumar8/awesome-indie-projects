@@ -86,6 +86,8 @@ We group projects into random categories that have absolutely nothing to do with
 
 ---
 
+- [yoio](https://en.yoio.is-a.bot) - Brazilian rule-based chatbot with no AI or language model; it learns from conversation. Open source Android app.
+
 ## 🧙‍♂️ Contributing
 
 Want to add your project? Awesome!
