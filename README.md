@@ -62,6 +62,7 @@ We group projects into random categories that have absolutely nothing to do with
 - [Extro](https://git.new/extro) - Open source browser extension starter kit 🧩
 - [GptWatermarkRemover](https://gpt-watermark-remover.com) - Remove invisible watermarks from GPT text content
 - [ConfettiSaaS](https://confettisaas.com) - Confetii-Powered Projects Directory
+- [Sofia](https://www.sofia-post.com/en) - Draft social captions from photos sent via WhatsApp and schedule posts for connected accounts.
 - [PizzaTime](https://pizza-time.app) - Say "thanks" to your teammates with a slice of pizza 🍕
 - [Grocery Buddy](https://grocerybuddy.mjit.in) - Free Simple Shopping Listing and Sharing App; Every Family's need
 - [Regex Forge](https://regexforge.com) - Regex editor for Mac
