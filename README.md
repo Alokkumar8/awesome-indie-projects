@@ -59,6 +59,7 @@ We group projects into random categories that have absolutely nothing to do with
 
 ## 🍕 Pizza Archaeology
 
+- [Eat the Earth Guide](https://www.eattheearthguide.fyi/) - Independent English/Chinese game companion with a free 15-utensil calorie calculator and 20-flavor browser-local checklist.
 - [Extro](https://git.new/extro) - Open source browser extension starter kit 🧩
 - [GptWatermarkRemover](https://gpt-watermark-remover.com) - Remove invisible watermarks from GPT text content
 - [ConfettiSaaS](https://confettisaas.com) - Confetii-Powered Projects Directory
